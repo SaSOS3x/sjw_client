@@ -31,22 +31,25 @@
 
 - `io.github.ialexvoss.sjwfixes.client.posture.*` (PostureBridge, PostureClientState, PostureHud,
   PostureStyle, MobPostureRenderer, SengokuPose);
-- `io.github.ialexvoss.sjwfixes.client.combat.{PostureDamageTooltip,TantoTooltip}`;
-- миксины `io.github.ialexvoss.sjwfixes.mixin.SengokuPoiseMeterMixin` и
-  `SengokuPostureTooltipMixin` (в `sjw_fixes.mixins.json`, секция `client`);
-- конфиг `config/sjw_fixes-client.toml`: `postureBars`, `mobPostureBars`;
-- ресурс `assets/sjw_fixes/textures/gui/posture_bar.png` и lang-ключи `sjw_fixes.tooltip.tanto.*`;
-- регистрация HUD-слоя (`sjw_fixes:posture_bar`) и событий — `sjwfixes.client.ClientSetup`,
+- `com.mamoru.sjmamoru.client.combat.{PostureDamageTooltip,TantoTooltip}`;
+- миксины `com.mamoru.sjmamoru.mixin.SengokuPoiseMeterMixin` и
+  `SengokuPostureTooltipMixin` (в `sj_mamoru_addon.mixins.json`, секция `client`);
+- конфиг `config/sj_mamoru_addon-client.toml`: `postureBars`, `mobPostureBars`;
+- ресурс `assets/sj_mamoru_addon/textures/gui/posture_bar.png` и lang-ключи
+  `sj_mamoru_addon.tooltip.tanto.*`;
+- регистрация HUD-слоя (`sj_mamoru_addon:posture_bar`) и событий — `com.mamoru.sjmamoru.client.ClientSetup`,
   вызывается из `SjwFixes` при `dist.isClient()`.
 
 ### Что это меняет для сборки/пользователя
 
 - В `mods/` должны стоять **`sjw_client-0.9.0.jar`** (DH + Chunky) и обновлённый
-  **`sjw_fixes-0.20.0-patched.jar`** (аддон с backstab + posture HUD). Старый
+  **`sj_mamoru_addon-0.21.0.jar`** (аддон с backstab + posture HUD; бывший
+  `sjw_fixes-0.20.0-patched.jar`, R8-5 выполнен). Старый
   `sjw_client-0.8.1.jar` надо удалить: иначе будут дублирующиеся миксины/события/ключи.
-- Настройки posture переехали из `config/sjw_client-client.toml` в `config/sjw_fixes-client.toml`
+- Настройки posture переехали из `config/sjw_client-client.toml` в `config/sj_mamoru_addon-client.toml`
   (`postureBars`, `mobPostureBars`); DH-настройки остались в `sjw_client-client.toml`.
-- После R8-5 (переименование аддона) пути `sjw_fixes` → `sj_mamoru_addon`.
+- R8-5 выполнен: modid/пакет/ресурсы аддона — `sj_mamoru_addon` / `com.mamoru.sjmamoru`;
+  старые пути `sjw_fixes` больше не используются.
 - Jar: `dist/sjw_client-0.9.0.jar`, SHA-256
   `3140768003b205947e4e154a7be5cb8fe0276959e43fd13866a8edb191322681` (24 291 байт).
 
