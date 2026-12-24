@@ -1,0 +1,17 @@
+{
+  "sjw_client.pregen.title": "World pre-generation",
+  "sjw_client.pregen.progress": "Generated: %s chunks (%s%%)",
+  "sjw_client.pregen.rate": "Speed: %s chunks/s, about %s left",
+  "sjw_client.pregen.cancel": "Cancel pre-generation",
+  "sjw_client.pregen.hint": "The world is not drawn meanwhile, so chunks generate faster",
+  "sjw_client.modes.entry": "SJW modes",
+  "sjw_client.modes.title": "SJW modes",
+  "sjw_client.modes.on": "On",
+  "sjw_client.modes.off": "Off",
+  "sjw_client.modes.detail": "Increased detail: %s",
+  "sjw_client.modes.detail.note": "On a GTX 1650 about -30%% FPS and +1.4 GB of video memory, meant for powerful graphics cards",
+  "sjw_client.modes.horizon": "Natural horizon: %s",
+  "sjw_client.modes.horizon.note": "LOD radius 160 instead of 256: about +3%% FPS, the haze is closer. While it is on, the radius and curvature in the DH menu have no effect",
+  "sjw_client.modes.no_dh": "Distant Horizons is not installed",
+  "sjw_client.modes.property": "The modes of this session are set by -Dsjw_client.modes, the buttons change only the saved ones"
+}

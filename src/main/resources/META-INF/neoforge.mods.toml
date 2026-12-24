@@ -1,0 +1,55 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "GPL-3.0-only"
+
+[[mods]]
+modId = "sjw_client"
+version = "0.9.0"
+displayName = "SJW Client"
+authors = "Mamoru"
+description = '''
+Client-only module for the Sengoku Jidai World pack that is not part of the mod itself:
+the Chunky extreme pre-generation screen (progress, speed, cancel; the world is hidden meanwhile so chunks generate faster),
+the "SJW modes" screen (options -> "SJW modes", or "Config" in the mod list) with two Distant Horizons modes: increased detail and
+natural horizon, and the Distant Horizons curved-quad face merging for tree trunks and bamboo.
+
+Sengoku Jidai gameplay client logic (Sekiro-style posture bars, mob posture bars, poise-meter hiding, posture/tanto tooltips)
+now lives in sj_mamoru_addon (the addon's sjw_fixes runtime until the rename), not here.
+
+Install on clients only. Chunky and Distant Horizons are optional: without them the corresponding parts are simply off.
+Source: the sengoku_jidai_world repo, module client; split out in Round 12 (sjw_client -> DH + Chunky only).
+'''
+displayTest = "IGNORE_ALL_VERSION"
+
+[[mixins]]
+config = "sjw_client.mixins.json"
+
+[[dependencies.sjw_client]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.sjw_client]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"
+
+# The extreme pre-generation screen listens to Chunky's API (single player only); without Chunky it is simply off.
+[[dependencies.sjw_client]]
+modId = "chunky"
+type = "optional"
+versionRange = "[1.4,)"
+ordering = "NONE"
+side = "CLIENT"
+
+# The two modes are set through Distant Horizons' API (DhModes, the only class that loads it); without DH the screen only says so.
+[[dependencies.sjw_client]]
+modId = "distanthorizons"
+type = "optional"
+versionRange = "[3.3,)"
+ordering = "NONE"
+side = "CLIENT"

@@ -1,0 +1,17 @@
+{
+  "sjw_client.pregen.title": "Прогрузка мира",
+  "sjw_client.pregen.progress": "Прогружено: %s чанков (%s%%)",
+  "sjw_client.pregen.rate": "Скорость: %s чанков/с, осталось около %s",
+  "sjw_client.pregen.cancel": "Отменить прогрузку",
+  "sjw_client.pregen.hint": "Пока идёт прогрузка, мир не рисуется: так чанки генерируются быстрее",
+  "sjw_client.modes.entry": "SJW: режимы",
+  "sjw_client.modes.title": "Режимы SJW",
+  "sjw_client.modes.on": "Вкл",
+  "sjw_client.modes.off": "Выкл",
+  "sjw_client.modes.detail": "Повышенная чёткость: %s",
+  "sjw_client.modes.detail.note": "На GTX 1650 около -30%% FPS и +1,4 ГБ видеопамяти, для мощных видеокарт",
+  "sjw_client.modes.horizon": "Естественный горизонт: %s",
+  "sjw_client.modes.horizon.note": "Радиус LOD 160 вместо 256: около +3%% FPS, дымка ближе. Пока режим включён, радиус и кривизна в меню DH не действуют",
+  "sjw_client.modes.no_dh": "Distant Horizons не установлен",
+  "sjw_client.modes.property": "Режимы этой сессии заданы свойством -Dsjw_client.modes, кнопки меняют только сохранённые"
+}
